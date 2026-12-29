@@ -1,0 +1,69 @@
+* { box-sizing:border-box }
+:root {
+  color:#192b40; background:#f3f6fa; font:14px "Segoe UI","Microsoft YaHei",sans-serif;
+  --ink:#1e5adc; --line:#dce3ec; --el-color-primary:var(--ink)
+}
+body, h1, h2, ul { margin:0; padding:0 }
+button,input,select,textarea { font:inherit; color:inherit }
+button { background:none; border:0; cursor:pointer; padding:6px; border-radius:7px; color:#4c607c; font-weight:500 }
+button:hover:not(:disabled) { background:#eaf1ff; color:var(--ink) }
+:disabled { cursor:default; opacity:.44 }
+fieldset:disabled { opacity:.85 }
+svg { width:17px; height:17px; flex:none }
+nav,strong,.row,h2,button,label,li,.actions span { display:flex; align-items:center; gap:9px }
+nav,main { max-width:1280px; width:94%; margin:auto }
+header { background:#132339; color:#fff }
+nav { height:64px; gap:20px }
+strong { font-size:21px; letter-spacing:-.6px }
+strong svg { width:33px; height:33px; background:#376ffe; padding:4px; border-radius:9px }
+.navtitle { padding-left:20px; border-left:1px solid #42536a }
+.status { margin-left:auto; color:#9ae8cf; font-size:13px }
+.status::before { content:''; display:inline-block; background:#4adbab; border-radius:100%; width:7px; height:7px; margin-right:8px }
+nav small { color:#bacbe0 }
+.title { margin:26px 0 20px; gap:16px }
+h1 { font-size:26px; letter-spacing:-.5px }
+small,.labels { font-size:13px; color:#65758b; font-weight:400 }
+fieldset { border:none; padding:0; margin:0; display:grid; grid-template-columns:minmax(265px, 1fr) minmax(645px,2.15fr); gap:20px }
+section { min-width:0; background:white; border:1px solid var(--line); border-radius:14px; padding:22px; box-shadow:0 3px 9px #182e5606 }
+h2 { font-size:17px; height:32px; margin-bottom:20px }
+h2>svg { width:20px; height:20px; color:var(--ink) }
+h2 button { font-size:14px }
+.end,.actions .primary { margin-left:auto }
+.photos { display:flex; flex-direction:column; align-self:start }
+.drop { width:100%; flex-direction:column; justify-content:center; background:#f5f9ff; border:1.5px dashed #99b9f6; border-radius:11px; min-height:236px; color:#2558c3; gap:12px; font-size:15px }
+.drop>* { pointer-events:none }
+.drop svg { width:44px; height:44px; margin-bottom:6px; stroke-width:1.5 }
+.drop.dragging { background:#d2e3ff }
+.drop.compact { min-height:48px; flex-direction:row }
+.compact svg { margin:0; width:20px; height:20px }
+.note { margin-top:16px; text-align:center }
+ul { max-height:200px; overflow:auto; margin-top:10px }
+li { padding:5px 0; border-bottom:1px solid #eef2f8 }
+li span { flex:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap }
+.editor { overflow:auto }
+label { margin-bottom:22px; gap:16px }
+input:not([type=checkbox]),select,textarea { background:white; border:1px solid #ccd7e5; border-radius:6px; padding:8px; min-width:0; outline-color:var(--ink) }
+textarea { resize:none; height:40px; min-height:40px; overflow:auto }
+.grid { min-width:550px; display:grid; align-items:center; gap:10px; grid-template-columns:1fr 118px 1.5fr 44px 28px 28px; padding:10px 0; border-bottom:1px solid #edf0f6 }
+.labels { padding:0 0 7px }
+.add { margin-top:13px; color:var(--ink) }
+.output { margin:20px 0 36px }
+.preview-container { max-height:380px; overflow:auto; border:1px solid var(--line); border-radius:8px }
+.preview-table { width:100%; table-layout:fixed; border-collapse:collapse; text-align:left }
+.preview-table th,.preview-table td { padding:12px 14px; border-right:1px solid var(--line); overflow-wrap:anywhere; vertical-align:top }
+.preview-table th { background:#eaf1ff; color:#1c4382; font-weight:400 }
+.preview-table th.fixed { color:#53647a; background:#f4f7fb }
+.preview-table td { background:white; color:#192b40; border-top:1px solid var(--line) }
+.preview-table th:last-child,.preview-table td:last-child { border-right:0 }
+.actions { margin-top:20px }
+.actions span { color:#13745f }
+.primary,.primary:hover:not(:disabled) { padding:12px 24px; background:var(--ink); color:white; font-size:15px; font-weight:600 }
+.primary:hover:not(:disabled) { background:#1547bf }
+[role=alert] { color:#a0222c; overflow-wrap:anywhere }
+.spin { animation:spin 1s linear infinite }
+@keyframes spin { to { transform:rotate(360deg) } }
+@media(max-width:1000px) {
+  fieldset { grid-template-columns:minmax(0,1fr) }
+  .drop { min-height:140px }
+  .row, h2 { flex-wrap:wrap; height:auto }
+}

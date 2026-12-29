@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "name": "标签编号",
+  "row_mode": "one_image_one_row",
+  "fields": [
+    {
+      "id": "sku",
+      "name": "编号",
+      "type": "text",
+      "source": "ocr",
+      "extract": {
+        "method": "anchor",
+        "keywords": [
+          "编号",
+          "SKU"
+        ],
+        "direction": "right"
+      },
+      "required": true
+    }
+  ]
+}

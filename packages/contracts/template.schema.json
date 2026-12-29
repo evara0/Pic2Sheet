@@ -1,0 +1,131 @@
+{
+  "$defs": {
+    "Anchor": {
+      "additionalProperties": false,
+      "properties": {
+        "method": {
+          "const": "anchor",
+          "title": "Method",
+          "type": "string"
+        },
+        "keywords": {
+          "items": {
+            "maxLength": 128,
+            "minLength": 1,
+            "pattern": "^[^\\x00-\\x1f]+$",
+            "type": "string"
+          },
+          "maxItems": 32,
+          "minItems": 1,
+          "title": "Keywords",
+          "type": "array"
+        },
+        "direction": {
+          "const": "right",
+          "default": "right",
+          "title": "Direction",
+          "type": "string"
+        }
+      },
+      "required": [
+        "method",
+        "keywords"
+      ],
+      "title": "Anchor",
+      "type": "object"
+    },
+    "Column": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 128,
+          "minLength": 1,
+          "pattern": "^[^\\x00-\\x1f]+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "maxLength": 128,
+          "minLength": 1,
+          "pattern": "^[^\\x00-\\x1f]+$",
+          "title": "Name",
+          "type": "string"
+        },
+        "type": {
+          "const": "text",
+          "default": "text",
+          "title": "Type",
+          "type": "string"
+        },
+        "source": {
+          "enum": [
+            "ocr",
+            "filename"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "extract": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Anchor"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "required": {
+          "default": false,
+          "title": "Required",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "source"
+      ],
+      "title": "Column",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "name": {
+      "maxLength": 128,
+      "minLength": 1,
+      "pattern": "^[^\\x00-\\x1f]+$",
+      "title": "Name",
+      "type": "string"
+    },
+    "row_mode": {
+      "const": "one_image_one_row",
+      "title": "Row Mode",
+      "type": "string"
+    },
+    "fields": {
+      "items": {
+        "$ref": "#/$defs/Column"
+      },
+      "maxItems": 128,
+      "minItems": 1,
+      "title": "Fields",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "name",
+    "row_mode",
+    "fields"
+  ],
+  "title": "Template",
+  "type": "object"
+}

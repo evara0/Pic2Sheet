@@ -1,0 +1,11 @@
+{
+  "productName": "Pic2Sheet", "version": "0.1.0", "identifier": "org.pic2sheet.desktop",
+  "build": {"frontendDist": "../../web/dist"},
+  "app": {"windows": [], "security": {"csp": null}},
+  "bundle": {
+    "active": true, "targets": ["nsis"],
+    "resources": {"../../../.local/packaged/pic2sheet/": "engine/"},
+    "icon": ["icons/icon.png", "icons/icon.ico"],
+    "windows": {"webviewInstallMode": {"type": "offlineInstaller", "silent": true}, "nsis": {"installMode": "currentUser", "installerHooks": "hooks.nsh"}}
+  }
+}

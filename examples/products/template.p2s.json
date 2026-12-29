@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "name": "商品清单",
+  "row_mode": "one_image_one_row",
+  "fields": [
+    {"id":"sku","name":"货号","type":"text","source":"ocr","required":true,
+     "extract":{"method":"anchor","keywords":["编号"],"direction":"right"}},
+    {"id":"product","name":"商品名称","type":"text","source":"ocr","required":true,
+     "extract":{"method":"anchor","keywords":["名称"],"direction":"right"}}
+  ]
+}
