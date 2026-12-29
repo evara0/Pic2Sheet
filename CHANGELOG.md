@@ -1,6 +1,6 @@
 # 更新记录
 
-## 0.1.0 · 未发布
+## [v0.1.0-beta.1](https://github.com/evara0/Pic2Sheet/releases/tag/v0.1.0-beta.1) · 预发布
 
 - Windows 工作台支持批量导入、配置定位词、从 XLSX 表头建列及导入导出 JSON 模板。
 - 本地 OCR 按图片生成行，编号按文本保存，缺失必填项和冲突值进入复核，坏图保留失败原因。

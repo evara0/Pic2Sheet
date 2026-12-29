@@ -2,7 +2,7 @@
 
 ## 使用安装测试版
 
-0.1.0 尚未正式发布。已取得可信测试安装包的用户可核对随包提供的 SHA-256，双击 `Pic2Sheet_0.1.0_x64-setup.exe`，按提示为当前用户安装，从开始菜单打开 Pic2Sheet。使用桌面版无需另装 Python、Node 或手动启动服务。建议先用[三张合成样例](../examples/products/)检查结果。更新前先下载结果、导出模板并关闭窗口。卸载可从 Windows 设置中的应用列表操作。
+从 [v0.1.0-beta.1 发布页](https://github.com/evara0/Pic2Sheet/releases/tag/v0.1.0-beta.1) 下载 Windows x64 安装包及 `SHA256SUMS.txt`。安装包未签名，核对 SHA-256 后双击 `Pic2Sheet_0.1.0_x64-setup.exe`，按提示为当前用户安装，从开始菜单打开 Pic2Sheet。使用桌面版无需另装 Python、Node 或手动启动服务。建议先用[三张合成样例](../examples/products/)检查结果。更新前先下载结果、导出模板并关闭窗口。卸载可从 Windows 设置中的应用列表操作。
 
 严格断网首次安装仍待验证。安装测试范围与已知限制见[安装记录](windows-installer-development.md)。
 

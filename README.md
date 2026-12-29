@@ -4,7 +4,14 @@
 
 [试用样例](examples/products/) · [Windows 指南](docs/desktop.md) · [WorkBuddy Skill](docs/skill.md) · [开发与贡献](CONTRIBUTING.md) · [更新记录](CHANGELOG.md)
 
-**0.1.0 开发预览 · Windows x64**　已有本地安装测试版，尚未发布可供下载的正式安装包。现在可从源码运行工作台。严格断网安装和 WorkBuddy 客户端调用仍待验证。
+## 下载 v0.1.0-beta.1
+
+| 下载 | 使用方式 |
+| --- | --- |
+| **[Windows x64 安装包 · 386.43 MiB](https://github.com/evara0/Pic2Sheet/releases/download/v0.1.0-beta.1/Pic2Sheet_0.1.0_x64-setup.exe)** | 双击安装，内含本地 OCR 模型，无需命令行。 |
+| **[WorkBuddy Skill 压缩包](https://github.com/evara0/Pic2Sheet/releases/download/v0.1.0-beta.1/pic2sheet-workbuddy-0.1.0.zip)** | 先安装桌面版或配置本地 CLI，再按[说明](docs/skill.md)导入 ZIP。宿主需能运行 Python 3.11。 |
+
+这是[预发布版](https://github.com/evara0/Pic2Sheet/releases/tag/v0.1.0-beta.1)，包内版本显示为 0.1.0。安装包未签名，下载后可核对 [SHA-256 校验值](https://github.com/evara0/Pic2Sheet/releases/download/v0.1.0-beta.1/SHA256SUMS.txt)。严格断网安装和 WorkBuddy 客户端调用仍待验证。
 
 ![商品清单模板把“编号”映射到“货号”，三张合成标签中有一张缺少货号](docs/images/workbench.png)
 
